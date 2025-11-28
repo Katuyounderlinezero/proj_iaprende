@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Convite Surpresa</title>
+    <link rel="stylesheet" href="./css.css" />
+</head>
+
+<body>
+    <canvas id="fx"></canvas>
+
+    <img class="side-gif left-gif"
+         src="https://i.giphy.com/xT0xeoWXk2oHyatPZS.webp"
+         alt="gif esquerda">
+
+    <img class="side-gif right-gif"
+         src="https://media1.giphy.com/media/KwUmc0GDoqtOw/giphy.gif"
+         alt="gif direita">
+
+    <main class="card" role="region" aria-label="Convite especial para o professor Leandro Frodo">
+
+        <section class="message-area">
+            <header>
+                <h1>Professor Leandro "Frodo" da Silva</h1>
+            </header>
+
+            <p class="sub">
+                <strong style="color:#ffca28">PARABÉNS!</strong>
+                Você acaba de ser escolhido para ser o
+                <strong style="color:#ffca28">REPRESENTANTE NA FORMATURA DO PROJETO PESCAR 2025!</strong>
+            </p>
+
+            <p class="lead">
+                O professor da QI conhecido pelo carisma, profissionalismo e, principalmente,
+                pela <strong style="color:#ffca28">PACIÊNCIA.</strong>
+                <br><br>
+                Seria um prazer incomensurável ter sua presença na nossa formatura ❤️
+            </p>
+
+            <section id="classList" class="class-list"></section>
+
+            <footer class="hint" style="font-size: 15px;">
+                Ao clicar em aceitar, você concorda com os termos e recebe a eterna gratidão dos alunos 🎓✨
+            </footer>
+        </section>
+
+        <aside class="rightcol">
+            <article id="badge" class="badge">
+                <figure id="portrait" class="portrait">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu1vD1G7SROinrzWWbY_k7w0OOYgWAXrXVaQ&s" alt="Foto do Frodo">
+                </figure>
+
+                <figcaption class="nickname">"Frodo"</figcaption>
+                <p class="role">Professor & Mentor</p>
+                <p class="traits">Inteligência • Disciplina • Paciência</p>
+            </article>
+
+            <div class="question-area">
+                <p class="question">
+                    Aceita ser nosso <span class="big">REPRESENTANTE?</span>
+                </p>
+
+                <div class="btns">
+                    <button class="yes" id="btnYes">ACEITAR</button>
+                    <button class="no" id="btnNo">RECUSAR</button>
+                </div>
+            </div>
+        </aside>
+
+
+        <div class="surprise" id="surprise" aria-hidden="true">
+    <h2 style="font-size:34px;margin:0;color:var(--accent)">ELE ACEITOU! 🎉</h2>
+    <p style="margin:8px 0 0 0;font-weight:700">A turma Projeto Pescar 2025 agradece e conta com sua presença na
+        nossa formatura!</p>
+    <p style="margin:10px 0 0 0;opacity:0.95">Assinaturas abaixo:</p>
+
+    <!-- ÁREA DOS NOMES FLUTUANDO -->
+    <div id="nameFloatArea"></div>
+
+    <div id="signatures"
+        style="margin-top:12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px;max-width:720px;margin-left:auto;margin-right:auto">
+    </div>
+
+    <div id="techLogos" class="logos-area">
+        <img src="icons/android.webp" alt="Android">
+        <img src="icons/flutter.png" alt="Flutter">
+        <img src="icons/gpt.png" alt="GPT">
+        <img src="icons/qi.jpeg" alt="QI">
+        <img src="icons/TodeFeriasAPP.png" alt="Tô de Férias App">
+    </div>
+</div>
+
+
+        <div class="smoke" aria-hidden="true">
+            <div class="p" style="animation:rise 4.5s ease-in-out infinite;left:10%"></div>
+            <div class="p" style="animation:rise 5.6s ease-in-out infinite;left:45%;width:20px;height:20px"></div>
+            <div class="p" style="animation:rise 6.3s ease-in-out infinite;left:75%;width:14px;height:14px"></div>
+        </div>
+    </div>
+
+    </main>
+
+    <script src="./js.js"></script>
+    <audio id="bgm" src="song/music.mp3" autoplay loop></audio>
+</body>
+</html>

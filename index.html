@@ -1,0 +1,85 @@
+
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <title>Cadastro do Sistema</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #0d1117;
+            color: #e3e3e3;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .box {
+            background: #161b22;
+            padding: 28px;
+            border-radius: 12px;
+            width: 340px;
+            box-shadow: 0 0 20px #000;
+        }
+        h2 {
+            margin-top: 0;
+            text-align: center;
+        }
+        label { font-size: 13px; opacity: .85; }
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 6px;
+            margin-bottom: 16px;
+            border: 1px solid #30363d;
+            border-radius: 6px;
+            background: #0d1117;
+            color: #fff;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #238636;
+            border: 0;
+            border-radius: 6px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        button:hover { background: #2ea043; }
+        .strange {
+            font-size: 10px;
+            opacity: .6;
+            text-align: center;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Teste de cadastro modelo</h2>
+
+    <label>Nome completo</label>
+    <input type="text" placeholder="Digite seu nome">
+
+    <label>Email corporativo</label>
+    <input type="email" placeholder="email@empresa.com">
+
+    <label>Código</label>
+    <input type="password" placeholder="********">
+
+    <button id="btnCad">Cadastrar</button>
+
+    <div class="strange">Versão 0.7.9 — Build instável • Acesso restrito</div>
+</div>
+
+<script>
+document.getElementById("btnCad").addEventListener("click", () => {
+    window.location.href = "scon.html"; // <-- SUA PÁGINA OFICIAL
+});
+</script>
+
+</body>
+</html>
